@@ -1,0 +1,127 @@
+baseURL: "https://devlog.daedalusinitiative.com/"
+languageCode: "en-us"
+title: "Daedalus Initiative Devlog"
+theme: "PaperMod"
+
+enableRobotsTXT: true
+enableGitInfo: true
+enableEmoji: true
+
+outputs:
+  home: ["HTML", "RSS", "JSON"]
+
+pagination:
+  pagerSize: 10
+
+minify:
+  disableXML: true
+
+taxonomies:
+  tag: "tags"
+
+params:
+  env: "production"
+  title: "Daedalus Initiative Devlog"
+  description: "Devlog for Daedalus Initiative — a 2D co-op space sim with patched-conics flight and mineable planets."
+  keywords: ["Daedalus Initiative", "devlog", "indie game", "space game", "Bevy", "Rust"]
+  author: "Spencer Vaterlaus"
+
+  defaultTheme: auto
+  disableThemeToggle: false
+  ShowShareButtons: true
+  ShowReadingTime: true
+  displayFullLangName: true
+  ShowPostNavLinks: true
+  ShowBreadCrumbs: true
+  ShowCodeCopyButtons: true
+  ShowWordCount: true
+  ShowRssButtonInSectionTermList: true
+  ShowToc: true
+  ShowFullTextinRSS: true
+  comments: true
+
+  # Giscus (https://giscus.app/) — fill in repoId/categoryId after enabling
+  # Discussions on the repo and installing the giscus GitHub App.
+  giscusRepo: "svaterlaus/daedalus-initiative-devlog"
+  giscusRepoId: "REPLACE_ME"
+  giscusCategory: "Announcements"
+  giscusCategoryId: "REPLACE_ME"
+
+  # EmailOctopus embed snippet lives in layouts/_shortcodes/subscribe.html.
+  subscribeURL: "/subscribe/"
+
+  homeInfoParams:
+    Title: "Daedalus Initiative"
+    Content: >
+      Devlog for a 2D co-op space sim: patched-conics orbital flight,
+      mineable 360° planetoids, and building your way to the next star.
+      Follow along as it's built in the open.
+
+  socialIcons:
+    - name: "rss"
+      url: "index.xml"
+
+  assets:
+    disableHLJS: true
+    favicon: "/favicon.ico"
+    favicon16x16: "/favicon-16x16.png"
+    favicon32x32: "/favicon-32x32.png"
+    apple_touch_icon: "/apple-touch-icon.png"
+
+  fuseOpts:
+    isCaseSensitive: false
+    shouldSort: true
+    location: 0
+    distance: 1000
+    threshold: 0.4
+    minMatchCharLength: 0
+    keys: ["title", "permalink", "summary", "content"]
+
+menu:
+  main:
+    - identifier: posts
+      name: "Posts"
+      url: /posts/
+      weight: 10
+    - identifier: subscribe
+      name: "Subscribe"
+      url: /subscribe/
+      weight: 20
+    - identifier: about
+      name: "About"
+      url: /about/
+      weight: 30
+    - identifier: archives
+      name: "Archive"
+      url: /archives/
+      weight: 40
+    - identifier: search
+      name: "Search"
+      url: /search/
+      weight: 50
+
+markup:
+  highlight:
+    noClasses: false
+    codeFences: true
+    guessSyntax: true
+    lineNos: false
+    style: "monokai"
+  goldmark:
+    renderer:
+      unsafe: true
+
+privacy:
+  vimeo:
+    disabled: false
+    simple: true
+  twitter:
+    disabled: false
+    enableDNT: true
+    simple: true
+  instagram:
+    disabled: false
+    simple: true
+  youtube:
+    disabled: false
+    privacyEnhanced: true
