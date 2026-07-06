@@ -42,7 +42,7 @@ params:
 
   # Giscus (https://giscus.app/) — fill in repoId/categoryId after enabling
   # Discussions on the repo and installing the giscus GitHub App.
-  giscusRepo: "svaterlaus/daedalus-initiative-devlog"
+  giscusRepo: "svaterlaus/daedalus-devlog"
   giscusRepoId: "REPLACE_ME"
   giscusCategory: "Announcements"
   giscusCategoryId: "REPLACE_ME"

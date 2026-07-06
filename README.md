@@ -42,7 +42,7 @@ The `/subscribe/` page embeds an [EmailOctopus](https://emailoctopus.com/) signu
 
 These are one-time, manual steps outside of this repo:
 
-- [ ] Create the public GitHub repo `svaterlaus/daedalus-initiative-devlog`, push this code to it.
+- [ ] Create the public GitHub repo `svaterlaus/daedalus-devlog`, push this code to it.
 - [ ] Enable **Discussions** on the repo, create an "Announcements" category.
 - [ ] Install the [Giscus GitHub App](https://github.com/apps/giscus) on the repo.
 - [ ] Generate config at [giscus.app](https://giscus.app/), copy `data-repo-id` / `data-category-id` into `hugo.yaml` (`params.giscusRepoId` / `params.giscusCategoryId`).
