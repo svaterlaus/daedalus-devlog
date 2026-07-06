@@ -1,0 +1,6 @@
+{{- /* Footer custom content: a lightweight email-subscribe nudge shown on every page. */}}
+{{- if ne .RelPermalink (site.Params.subscribeURL | default "/subscribe/") }}
+<div class="footer-subscribe-cta">
+    <a href="{{ site.Params.subscribeURL | default "/subscribe/" | relLangURL }}">Get new posts by email &rarr;</a>
+</div>
+{{- end }}
