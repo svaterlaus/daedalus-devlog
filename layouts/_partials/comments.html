@@ -1,0 +1,43 @@
+{{- /* Comments area start: Giscus (https://giscus.app/), backed by GitHub Discussions. */}}
+{{- $repoId := site.Params.giscusRepoId }}
+{{- $categoryId := site.Params.giscusCategoryId }}
+{{- if and $repoId $categoryId (ne $repoId "REPLACE_ME") (ne $categoryId "REPLACE_ME") }}
+<div id="giscus-comments"></div>
+<script src="https://giscus.app/client.js"
+        data-repo="{{ site.Params.giscusRepo }}"
+        data-repo-id="{{ $repoId }}"
+        data-category="{{ site.Params.giscusCategory }}"
+        data-category-id="{{ $categoryId }}"
+        data-mapping="pathname"
+        data-strict="0"
+        data-reactions-enabled="1"
+        data-emit-metadata="0"
+        data-input-position="bottom"
+        data-theme="{{ if eq site.Params.defaultTheme "dark" }}dark{{ else }}light{{ end }}"
+        data-lang="en"
+        data-loading="lazy"
+        crossorigin="anonymous"
+        async>
+</script>
+<script>
+    // Keep the giscus iframe theme in sync with PaperMod's light/dark toggle.
+    (function () {
+        function giscusTheme() {
+            return document.documentElement.dataset.theme === "dark" ? "dark" : "light";
+        }
+        function sendConfig() {
+            var iframe = document.querySelector("iframe.giscus-frame");
+            if (!iframe) return;
+            iframe.contentWindow.postMessage(
+                { giscus: { setConfig: { theme: giscusTheme() } } },
+                "https://giscus.app"
+            );
+        }
+        new MutationObserver(sendConfig).observe(document.documentElement, {
+            attributes: true,
+            attributeFilter: ["data-theme"],
+        });
+    })();
+</script>
+{{- end }}
+{{- /* Comments area end */}}
