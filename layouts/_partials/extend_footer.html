@@ -1,6 +1,11 @@
-{{- /* Footer custom content: a lightweight email-subscribe nudge shown on every page. */}}
-{{- if ne .RelPermalink (site.Params.subscribeURL | default "/subscribe/") }}
+{{- /*
+  Footer custom content: a lightweight email-subscribe nudge shown on every page.
+
+  Note: this partial is invoked via `partialCached` in the theme's footer.html, keyed only by
+  Layout/Kind/hideFooter/ShowCodeCopyButtons — not by page path. Any per-page logic here (e.g.
+  hiding on a specific page) would be cached across all pages sharing that key, so keep this
+  content the same for every page.
+*/}}
 <div class="footer-subscribe-cta">
     <a href="{{ site.Params.subscribeURL | default "/subscribe/" | relLangURL }}">Get new posts by email &rarr;</a>
 </div>
-{{- end }}

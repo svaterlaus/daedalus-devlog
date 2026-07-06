@@ -1,5 +1,5 @@
 baseURL: "https://devlog.daedalusinitiative.com/"
-languageCode: "en-us"
+locale: "en-US"
 title: "Daedalus Initiative Devlog"
 theme: "PaperMod"
 
@@ -115,7 +115,7 @@ privacy:
   vimeo:
     disabled: false
     simple: true
-  twitter:
+  x:
     disabled: false
     enableDNT: true
     simple: true
