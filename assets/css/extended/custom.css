@@ -1,0 +1,31 @@
+:root {
+    --accent: rgb(88, 101, 242);
+}
+
+:root[data-theme="dark"] {
+    --accent: rgb(130, 150, 255);
+}
+
+.post-entry .entry-header h2,
+.post-single .post-title,
+article header h1 {
+    letter-spacing: -0.01em;
+}
+
+a {
+    text-decoration-color: var(--accent);
+}
+
+.post-entry:hover .entry-header h2,
+.entry-content a,
+.entry-content a:visited {
+    color: var(--accent);
+}
+
+#top-link {
+    background: var(--accent);
+}
+
+.social-icons a:hover {
+    color: var(--accent);
+}
