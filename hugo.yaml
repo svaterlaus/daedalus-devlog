@@ -1,6 +1,6 @@
-baseURL: "https://devlog.daedalusinitiative.com/"
+baseURL: "https://devlog.daedalusprotocol.com/"
 locale: "en-US"
-title: "Daedalus Initiative Devlog"
+title: "Daedalus Protocol Devlog"
 theme: "PaperMod"
 
 enableRobotsTXT: true
@@ -21,9 +21,9 @@ taxonomies:
 
 params:
   env: "production"
-  title: "Daedalus Initiative Devlog"
-  description: "Devlog for Daedalus Initiative — a 2D co-op space sim with patched-conics flight and mineable planets."
-  keywords: ["Daedalus Initiative", "devlog", "indie game", "space game", "Bevy", "Rust"]
+  title: "Daedalus Protocol Devlog"
+  description: "Devlog for Daedalus Protocol — a 2D co-op space sim with patched-conics flight and mineable planets."
+  keywords: ["Daedalus Protocol", "devlog", "indie game", "space game", "Bevy", "Rust"]
   author: "Spencer Vaterlaus"
 
   defaultTheme: auto
@@ -51,7 +51,7 @@ params:
   subscribeURL: "/subscribe/"
 
   homeInfoParams:
-    Title: "Daedalus Initiative"
+    Title: "Daedalus Protocol"
     Content: >
       Devlog for a 2D co-op space sim: patched-conics orbital flight,
       mineable 360° planetoids, and building your way to the next star.

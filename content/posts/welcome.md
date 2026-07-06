@@ -1,12 +1,12 @@
 ---
-title: "Welcome to the Daedalus Initiative Devlog"
+title: "Welcome to the Daedalus Protocol Devlog"
 date: 2026-07-06
 draft: false
 tags: ["announcement"]
-summary: "Why this devlog exists, what Daedalus Initiative is, and what to expect from future posts."
+summary: "Why this devlog exists, what Daedalus Protocol is, and what to expect from future posts."
 ---
 
-Hi — I'm Spencer, and I'm building **Daedalus Initiative**: a 2D side-scrolling, cooperative space sim that pairs Kerbal Space Program–grade rocket engineering with fully mineable, 360° planetoids.
+Hi — I'm Spencer, and I'm building **Daedalus Protocol**: a 2D side-scrolling, cooperative space sim that pairs Kerbal Space Program–grade rocket engineering with fully mineable, 360° planetoids.
 
 This devlog is where I'll post development updates as they happen: what's working, what broke, and the design decisions along the way. It's meant to be quick and informal — closer to a build log than a polished newsletter.
 

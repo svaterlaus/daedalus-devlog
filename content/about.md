@@ -6,7 +6,7 @@ comments: false
 ShowToc: false
 ---
 
-**Daedalus Initiative** is a 2D side-scrolling, cooperative space sim: Kerbal Space Program–grade rocket engineering, patched-conics orbital flight, and fully mineable 360° planetoids.
+**Daedalus Protocol** is a 2D side-scrolling, cooperative space sim: Kerbal Space Program–grade rocket engineering, patched-conics orbital flight, and fully mineable 360° planetoids.
 
 You and your friends are autonomous **interstellar exploration probes**, coasted into an uncharted star system on the last of your antimatter fuel. To continue the mission you mine, refine, build, and fly your way to producing enough antimatter to refuel and depart for the next star.
 

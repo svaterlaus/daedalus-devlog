@@ -1,6 +1,6 @@
-# Daedalus Initiative Devlog
+# Daedalus Protocol Devlog
 
-Public devlog for **Daedalus Initiative** (a 2D co-op space sim), built with [Hugo](https://gohugo.io/) and the [PaperMod](https://github.com/adityatelange/hugo-PaperMod) theme, deployed to GitHub Pages at [devlog.daedalusinitiative.com](https://devlog.daedalusinitiative.com).
+Public devlog for **Daedalus Protocol** (a 2D co-op space sim), built with [Hugo](https://gohugo.io/) and the [PaperMod](https://github.com/adityatelange/hugo-PaperMod) theme, deployed to GitHub Pages at [devlog.daedalusprotocol.com](https://devlog.daedalusprotocol.com).
 
 ## Writing a new post
 
@@ -48,7 +48,7 @@ These are one-time, manual steps outside of this repo:
 - [ ] Generate config at [giscus.app](https://giscus.app/), copy `data-repo-id` / `data-category-id` into `hugo.yaml` (`params.giscusRepoId` / `params.giscusCategoryId`).
 - [ ] Create an EmailOctopus account + list, build an embedded signup form, copy the embed snippet into `layouts/shortcodes/subscribe.html`.
 - [ ] In repo Settings → Pages, set Source to "GitHub Actions".
-- [ ] Add a DNS `CNAME` record: `devlog.daedalusinitiative.com` → `svaterlaus.github.io`.
+- [ ] Add a DNS `CNAME` record: `devlog.daedalusprotocol.com` → `svaterlaus.github.io`.
 - [ ] Once the cert issues, enable "Enforce HTTPS" in Pages settings.
 
 ## Repository layout
