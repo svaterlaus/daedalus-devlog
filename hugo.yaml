@@ -22,7 +22,7 @@ taxonomies:
 params:
   env: "production"
   title: "Daedalus Protocol Devlog"
-  description: "Devlog for Daedalus Protocol — a 2D co-op space sim with patched-conics flight and mineable planets."
+  description: "Devlog for Daedalus Protocol — a 2D co-op space sim with real orbital physics."
   keywords: ["Daedalus Protocol", "devlog", "indie game", "space game", "Bevy", "Rust"]
   author: "Spencer Vaterlaus"
 
@@ -43,9 +43,9 @@ params:
   # Giscus (https://giscus.app/) — fill in repoId/categoryId after enabling
   # Discussions on the repo and installing the giscus GitHub App.
   giscusRepo: "svaterlaus/daedalus-devlog"
-  giscusRepoId: "REPLACE_ME"
+  giscusRepoId: "R_kgDOTPpzTg"
   giscusCategory: "Announcements"
-  giscusCategoryId: "REPLACE_ME"
+  giscusCategoryId: "DIC_kwDOTPpzTs4DApfa"
 
   # EmailOctopus embed snippet lives in layouts/_shortcodes/subscribe.html.
   subscribeURL: "/subscribe/"
@@ -53,9 +53,7 @@ params:
   homeInfoParams:
     Title: "Daedalus Protocol"
     Content: >
-      Devlog for a 2D co-op space sim: patched-conics orbital flight,
-      mineable 360° planetoids, and building your way to the next star.
-      Follow along as it's built in the open.
+      A 2D co-op space sim with real orbital physics. Explore unknown worlds, extract resources, design spacecraft, and fly them across a 20-million-km-wide solar system as you progress from the ground to interstellar.
 
   socialIcons:
     - name: "rss"

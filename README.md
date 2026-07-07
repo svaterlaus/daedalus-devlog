@@ -28,7 +28,7 @@ Requires the [extended Hugo binary](https://gohugo.io/installation/).
 hugo server -D
 ```
 
-Then open http://localhost:1313/. `-D` includes draft posts in the preview.
+Then open [http://localhost:1313/](http://localhost:1313/). `-D` includes draft posts in the preview.
 
 ## Comments
 
@@ -42,9 +42,9 @@ The `/subscribe/` page embeds an [EmailOctopus](https://emailoctopus.com/) signu
 
 These are one-time, manual steps outside of this repo:
 
-- [ ] Create the public GitHub repo `svaterlaus/daedalus-devlog`, push this code to it.
-- [ ] Enable **Discussions** on the repo, create an "Announcements" category.
-- [ ] Install the [Giscus GitHub App](https://github.com/apps/giscus) on the repo.
+- [x] Create the public GitHub repo `svaterlaus/daedalus-devlog`, push this code to it.
+- [x] Enable **Discussions** on the repo, create an "Announcements" category.
+- [x] Install the [Giscus GitHub App](https://github.com/apps/giscus) on the repo.
 - [ ] Generate config at [giscus.app](https://giscus.app/), copy `data-repo-id` / `data-category-id` into `hugo.yaml` (`params.giscusRepoId` / `params.giscusCategoryId`).
 - [ ] Create an EmailOctopus account + list, build an embedded signup form, copy the embed snippet into `layouts/shortcodes/subscribe.html`.
 - [ ] In repo Settings → Pages, set Source to "GitHub Actions".
@@ -63,3 +63,4 @@ themes/PaperMod/   Theme (git submodule)
 static/            Static files copied as-is (CNAME, favicons, etc.)
 .github/workflows/ CI build + deploy to GitHub Pages
 ```
+
